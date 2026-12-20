@@ -1,0 +1,9 @@
+{
+  "name": "TreatmentsWise MCP Server",
+  "url": "https://github.com/madrank8/treatmentswise-mcp",
+  "category": "search",
+  "transport": "http",
+  "description": "Compare US telehealth providers for weight loss, ED, TRT/HRT and hair loss: published prices, cancellation terms and reviews. Free, no account or API key. Endpoint: `https://mcp.treatmentswise.com/mcp`",
+  "endpoint": "https://mcp.treatmentswise.com/mcp",
+  "registry": "com.treatmentswise/mcp"
+}
